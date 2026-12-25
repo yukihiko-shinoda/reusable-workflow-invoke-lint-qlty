@@ -123,7 +123,7 @@ jobs:
 
 | Name | Type | Default | Description |
 | --- | --- | --- | --- |
-| `python-version` | string | `'3.14'` | Python version passed to [`astral-sh/setup-uv`]. |
+| `python-version` | string | `'3.15'` | Python version passed to [`astral-sh/setup-uv`]. |
 | `add-prefix` | string | `''` | Path prefix prepended to coverage file paths by [`qltysh/qlty-action/coverage`]. Use for monorepo layouts. |
 
 [invoke-lint]: https://github.com/yukihiko-shinoda/invoke-lint
